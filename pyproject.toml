@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "xsd-duration-check"
+version = "0.1.0"
+description = "Check one saved XML Schema duration against the XSD 1.1 lexical expression."
+requires-python = ">=3.9"
+license = "MIT"
+dependencies = []
+keywords = ["xsd", "xml-schema", "duration", "lexical", "datatype", "offline", "syntax"]
+
+[project.scripts]
+xsd-duration-check = "xsd_duration_check.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/xsd-duration-check"
+Issues = "https://github.com/bde-labs/xsd-duration-check/issues"
+
+[tool.setuptools]
+packages = ["xsd_duration_check"]
